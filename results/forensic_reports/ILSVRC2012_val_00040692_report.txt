@@ -1,0 +1,16 @@
+=======================================================
+SYNTHETIC MEDIA FORENSIC REPORT
+=======================================================
+File             : images/GenImage/real/genimage_vqdm/ILSVRC2012_val_00040692.npy
+Dataset          : GenImage
+Ground truth     : real
+
+VERDICT          : Real
+Confidence       : 84.5%
+Risk Level       : Low
+FAS Score        : 0.845  (0=Fake, 1=Real)
+Evidence consistency: Consistent
+
+KEY FINDINGS:
+No strong manipulation evidence
+=======================================================

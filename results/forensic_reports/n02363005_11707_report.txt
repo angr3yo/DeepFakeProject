@@ -1,0 +1,16 @@
+=======================================================
+SYNTHETIC MEDIA FORENSIC REPORT
+=======================================================
+File             : images/GenImage/real/genimage_glide/n02363005_11707.npy
+Dataset          : GenImage
+Ground truth     : real
+
+VERDICT          : Real
+Confidence       : 99.8%
+Risk Level       : Low
+FAS Score        : 0.9976  (0=Fake, 1=Real)
+Evidence consistency: Consistent
+
+KEY FINDINGS:
+No strong manipulation evidence
+=======================================================

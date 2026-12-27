@@ -1,0 +1,16 @@
+=======================================================
+SYNTHETIC MEDIA FORENSIC REPORT
+=======================================================
+File             : images/CelebDF/real/celebdf_real/id36_0009.npy
+Dataset          : CelebDF
+Ground truth     : real
+
+VERDICT          : Real
+Confidence       : 97.1%
+Risk Level       : Low
+FAS Score        : 0.9707  (0=Fake, 1=Real)
+Evidence consistency: Consistent
+
+KEY FINDINGS:
+No strong manipulation evidence
+=======================================================

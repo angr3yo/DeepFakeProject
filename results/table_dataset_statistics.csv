@@ -1,0 +1,8 @@
+Dataset,Modality,Samples
+GenImage,Image,19500
+CelebDF,Image/Video,6529
+FF++,Video,2100
+FakeAVCeleb,Audio/Video,4901
+LAV-DF,Audio/Video,6000
+ASVspoof2021,Audio,2000
+DFDC,Video,Sample

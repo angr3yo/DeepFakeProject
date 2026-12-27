@@ -1,0 +1,16 @@
+=======================================================
+SYNTHETIC MEDIA FORENSIC REPORT
+=======================================================
+File             : images/GenImage/real/genimage_wukong/n02823750_4295.npy
+Dataset          : GenImage
+Ground truth     : real
+
+VERDICT          : Real
+Confidence       : 99.7%
+Risk Level       : Low
+FAS Score        : 0.9965  (0=Fake, 1=Real)
+Evidence consistency: Consistent
+
+KEY FINDINGS:
+No strong manipulation evidence
+=======================================================

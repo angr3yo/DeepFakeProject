@@ -1,0 +1,7 @@
+{
+  "original_E7_auc": 1.0,
+  "identity_disjoint_E7_auc": 0.9999,
+  "pct_identities_in_both_classes": 0.4036,
+  "pct_test_identities_seen_in_train_original_split": 0.895,
+  "leak_structurally_present": true
+}

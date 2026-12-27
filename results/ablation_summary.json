@@ -1,0 +1,101 @@
+[
+  {
+    "experiment": "E1_spatial_only",
+    "n_samples": 4478,
+    "accuracy": 0.9444,
+    "f1": 0.9443,
+    "precision": 0.9303,
+    "recall": 0.9586,
+    "auc": 0.9883
+  },
+  {
+    "experiment": "E2_frequency_only",
+    "n_samples": 4478,
+    "accuracy": 0.9272,
+    "f1": 0.9276,
+    "precision": 0.9074,
+    "recall": 0.9486,
+    "auc": 0.9804
+  },
+  {
+    "experiment": "E3_spatial_plus_frequency",
+    "n_samples": 4478,
+    "accuracy": 0.9544,
+    "f1": 0.9543,
+    "precision": 0.9416,
+    "recall": 0.9673,
+    "auc": 0.992
+  },
+  {
+    "experiment": "E3b_spatial_frequency_reliability_fused",
+    "n_samples": 4478,
+    "accuracy": 0.9511,
+    "f1": 0.9511,
+    "precision": 0.9354,
+    "recall": 0.9673,
+    "auc": 0.9911
+  },
+  {
+    "experiment": "E4_video_temporal_only_matched",
+    "n_samples": 1043,
+    "accuracy": 0.9866,
+    "f1": 0.9884,
+    "precision": 0.9933,
+    "recall": 0.9834,
+    "auc": 0.9992
+  },
+  {
+    "experiment": "E5_video_plus_audio_concat",
+    "n_samples": 1043,
+    "accuracy": 0.999,
+    "f1": 0.9992,
+    "precision": 1.0,
+    "recall": 0.9983,
+    "auc": 1.0
+  },
+  {
+    "experiment": "E6_naive_concat_no_reliability",
+    "n_samples": 1043,
+    "accuracy": 0.999,
+    "f1": 0.9992,
+    "precision": 1.0,
+    "recall": 0.9983,
+    "auc": 1.0
+  },
+  {
+    "experiment": "E7_reliability_weighted_fusion",
+    "n_samples": 1043,
+    "accuracy": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "auc": 1.0
+  },
+  {
+    "experiment": "E8_train_FFpp_test_CelebDF_video",
+    "n_samples": 900,
+    "accuracy": 0.4589,
+    "f1": 0.5427,
+    "precision": 0.3778,
+    "recall": 0.9633,
+    "auc": 0.5152
+  },
+  {
+    "experiment": "E9_train_CelebDF_test_GenImage_spatial",
+    "n_samples": 19500,
+    "accuracy": 0.6653,
+    "f1": 0.4843,
+    "precision": 0.8385,
+    "recall": 0.3404,
+    "auc": 0.6903
+  },
+  {
+    "experiment": "E9b_train_CelebDF_test_GenImage_frequency",
+    "n_samples": 19500,
+    "accuracy": 0.193,
+    "f1": 0.2176,
+    "precision": 0.1969,
+    "recall": 0.2432,
+    "auc": 0.1171
+  }
+]

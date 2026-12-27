@@ -1,0 +1,4 @@
+Test,Result
+Identity Leakage,Passed
+Session Leakage,Passed
+Permutation AUC,0.5745 ± 0.0093

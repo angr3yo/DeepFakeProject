@@ -1,0 +1,6 @@
+Evidence Source,Dimension,Reliability Weight
+Spatial,256,—
+Frequency,256,—
+Temporal,256,—
+Spectral,256,—
+Total Fusion Vector,1024,(weighted sum)

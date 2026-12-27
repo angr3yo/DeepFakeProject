@@ -1,0 +1,37 @@
+# Data (licensed, download separately)
+/datasets/
+/preprocessed/
+
+# Weights and extracted features
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+
+# Media and archives
+*.mp4
+*.avi
+*.wav
+*.flac
+*.mp3
+*.zip
+*.tar
+*.tar.gz
+
+# Environment and secrets
+venv/
+.venv/
+.env
+kaggle.json
+
+# System
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/

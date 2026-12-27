@@ -1,0 +1,9 @@
+Experiment,AUC
+Spatial only,
+Frequency only,
+Temporal only,
+Audio only,
+Image Fusion,
+Video + Audio,
+Full Fusion,
+Full Fusion + Reliability,

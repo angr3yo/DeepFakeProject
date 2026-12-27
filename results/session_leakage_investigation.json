@@ -1,0 +1,6 @@
+{
+  "single_feature_max_auc": 0.9934,
+  "permutation_test_mean_auc": 0.5745,
+  "permutation_test_std_auc": 0.0093,
+  "session_leak_detected": true
+}

@@ -1,0 +1,16 @@
+=======================================================
+SYNTHETIC MEDIA FORENSIC REPORT
+=======================================================
+File             : images/CelebDF/fake/celebdf_synthesis/id23_id9_0004.npy
+Dataset          : CelebDF
+Ground truth     : fake
+
+VERDICT          : Synthetic
+Confidence       : 100.0%
+Risk Level       : High
+FAS Score        : 0.0  (0=Fake, 1=Real)
+Evidence consistency: Consistent
+
+KEY FINDINGS:
+Frequency-domain anomalies detected
+=======================================================

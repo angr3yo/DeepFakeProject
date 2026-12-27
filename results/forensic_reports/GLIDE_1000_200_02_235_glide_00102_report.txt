@@ -1,0 +1,16 @@
+=======================================================
+SYNTHETIC MEDIA FORENSIC REPORT
+=======================================================
+File             : images/GenImage/fake/genimage_glide/GLIDE_1000_200_02_235_glide_00102.npy
+Dataset          : GenImage
+Ground truth     : fake
+
+VERDICT          : Synthetic
+Confidence       : 100.0%
+Risk Level       : High
+FAS Score        : 0.0  (0=Fake, 1=Real)
+Evidence consistency: Consistent
+
+KEY FINDINGS:
+Spatial artifacts detected; Frequency-domain anomalies detected
+=======================================================
