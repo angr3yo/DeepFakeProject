@@ -1,9 +1,12 @@
-Experiment,AUC
-Spatial only,
-Frequency only,
-Temporal only,
-Audio only,
-Image Fusion,
-Video + Audio,
-Full Fusion,
-Full Fusion + Reliability,
+experiment,n_samples,accuracy,f1,precision,recall,auc
+E1_spatial_only,4478,0.9444,0.9443,0.9303,0.9586,0.9883
+E2_frequency_only,4478,0.9272,0.9276,0.9074,0.9486,0.9804
+E3_spatial_plus_frequency,4478,0.9544,0.9543,0.9416,0.9673,0.992
+E3b_spatial_frequency_reliability_fused,4478,0.9511,0.9511,0.9354,0.9673,0.9911
+E4_video_temporal_only_matched,1043,0.9866,0.9884,0.9933,0.9834,0.9992
+E5_video_plus_audio_concat,1043,0.999,0.9992,1.0,0.9983,1.0
+E6_naive_concat_no_reliability,1043,0.999,0.9992,1.0,0.9983,1.0
+E7_reliability_weighted_fusion,1043,1.0,1.0,1.0,1.0,1.0
+E8_train_FFpp_test_CelebDF_video,900,0.4589,0.5427,0.3778,0.9633,0.5152
+E9_train_CelebDF_test_GenImage_spatial,19500,0.6653,0.4843,0.8385,0.3404,0.6903
+E9b_train_CelebDF_test_GenImage_frequency,19500,0.193,0.2176,0.1969,0.2432,0.1171

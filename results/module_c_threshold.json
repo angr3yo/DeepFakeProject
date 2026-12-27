@@ -2,5 +2,5 @@
   "module_c_optimal_threshold": 0.7290588617324829,
   "module_c_default_accuracy": 0.63,
   "module_c_optimal_accuracy": 0.6622222222222223,
-  "module_c_auc": 0.2635166666666666
+  "module_c_auc": 0.7365
 }

@@ -35,7 +35,9 @@ Each module outputs a 256-dimensional evidence vector. A reliability score, from
 
 ### Limitations
 
-- **Near-perfect fusion scores (E5-E7) are within-distribution.** We checked them for identity leakage: AUC stayed at 0.9999 on an identity-disjoint split, and fell to 0.5745 +/- 0.0093 when labels were shuffled within each identity. A remaining confound cannot be fully ruled out (see notebook 15).
+- **E1-E7 are likely optimistic.** The evidence modules were trained on part of the same data these experiments test on. For example, modules C and D trained on about 85% of the FakeAVCeleb clips, and E4-E7 use features from all of them.
+- **E4-E7 test pairs are not independent.** The 5,212 video-audio pairs come from at most 1,200 videos, so the same video can appear in both train and test.
+- **The leakage checks only cover part of this.** AUC stayed at 0.9999 on an identity-disjoint split and fell to 0.5745 +/- 0.0093 when labels were shuffled within each identity. Both checks re-split the final classifier only, not the evidence modules. Notebook 15 also flags a possible remaining confound.
 - **Cross-dataset generalisation is weak (E8-E9b).** Frequency evidence in particular does not transfer to unseen generators.
 
 This is research code, not a tool for making real decisions about whether media is authentic.
@@ -46,9 +48,8 @@ Run in order.
 
 | Notebook | Purpose |
 |---|---|
-| `dataset_downloader_v2` | Download datasets |
 | `01` - `03` | Preprocess images, video and audio |
-| `04` - `07` | Train evidence modules A-D |
+| `04` - `07` | Train evidence modules A-D. `06_..._1` is the training run for module C, `06_module_C_video_temporal` evaluates it and extracts features |
 | `08` | Threshold tuning |
 | `09` | Explainability |
 | `10` | Reliability scoring |
@@ -56,17 +57,19 @@ Run in order.
 | `12` | Reasoning, FAS and report |
 | `13` | Ablation experiments (E1-E9b) |
 | `14` - `15` | Leakage investigation |
-| `16` | Generate final report |
+| `16` | Draft report generator (uses placeholders when an input is missing) |
 | `paper_figures` | Figures used in the paper |
 
 Images are removed from notebook outputs because they can show faces from licensed datasets. Text outputs, including metrics, are kept.
 
 ## Setup
 
+Developed on macOS with Python 3.11.
+
 ```bash
 git clone https://github.com/angr3yo/DeepFakeProject.git
 cd DeepFakeProject
-python3 -m venv venv && source venv/bin/activate
+python3.11 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 ```
 
